@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <div>
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="nom complet" placeholder="Nom complet" aria-required="true">
+        </div>
+
+        <fieldset>
+            <legend>Selecciona un pla</legend>
+
+            <div class="radio-group">
+                <input type="radio" id="basic" value="basic" name="plan"> 
+                <label for="basic">Bàsic</label>
+            </div>
+            
+            <div class="radio-group">
+                <input type="radio" id="premium" value="premium" name="plan"> 
+                <label for="premium">Premium</label>
+            </div>
+
+        </fieldset>
+
+        <button type="submit">
+            Enviar
+        </button>
+            
+    </form>
+</body>
+</html>
