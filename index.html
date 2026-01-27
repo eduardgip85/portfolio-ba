@@ -3,35 +3,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Portfolio HTML & CSS</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <form>
-        <div>
-            <label for="name">Nom complet</label>
-            <input type="text" id="name" name="nom complet" placeholder="Nom complet" aria-required="true">
+    
+    <section id="navigation"> 
+        <nav class="nav">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </section>
+
+    <section id="hero" aria-label="Thats the hero of the page">
+        <h1>Hi, I'm Eduard Goma</h1>
+        <h3>Full Stack web Developer</h3>
+        <p>I craft beatiful and functional web experiences with modern technologies. Passionate about clean code and innovative solutions.</p>
+
+        <div id="social">
+            <a href="">
+                <img src="images/github.png" alt="">
+            </a>
+            <a href="">
+                <img src="images/linkedin.png" alt="">
+            </a>
+            <a href="">
+                <img src="images/email.png" alt="">
+            </a>
         </div>
 
-        <fieldset>
-            <legend>Selecciona un pla</legend>
+        <a id="btn-view" href="#about">View my work</a>
+    </section>
 
-            <div class="radio-group">
-                <input type="radio" id="basic" value="basic" name="plan"> 
-                <label for="basic">Bàsic</label>
+    <section id="about">
+        <div id="about-container">
+            <div class="img-about"></div>
+            <div class="text-about">
+                <h1>About me</h1>
+                <p>
+                    I'm a passionate web developer with over 5 years of experience building responsive and user-friendly web applications. I specialize in modern JavaScript frameworks and have a keen eye for design.
+                    <br>
+                    My journey in web development started with a curiosity about how websites work, and has evolved into a career where I get to create digital experiences that make a difference.
+                    <br>
+                    When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.
+                    (lorem coding)
+                </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div id="skills-container">
+            <div id="front-end-skills">
+                <h3>Frontend</h3>
+                <ul>
+                    <li>React & Next.js</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind CSS</li>
+                    <li>HTML5 & CSS3</li>
+                </ul>
             </div>
-            
-            <div class="radio-group">
-                <input type="radio" id="premium" value="premium" name="plan"> 
-                <label for="premium">Premium</label>
+            <div id="back-end-skills">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>MongoDB</li>
+                    <li>PostgreSQL</li>
+                </ul>
             </div>
+            <div id="ui-ux-skills">
+                <h3>UI/UX</h3>
+                <ul>
+                    <li>Figma</li>
+                    <li>Responsive Design</li>
+                    <li>User Research</li>
+                    <li>Prototyping</li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
-        </fieldset>
+    <section id="projects">
+        <h1>My projects</h1>
+        <div class="projects-container">
+            <div id="projects1" class="card-project">
+                <img src="images/proj1.png" alt="">
+                <div id="container-card">
+                    <h4>Ammartec</h4>
+                    <p>Creation of a webpage from scratch on a space design sector</p>
+                    <div class="tecnologies">
+                        <span>Laravel</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="https://www.amartec.es/" target="_blank">Go to project</a>
+                </div>
+            </div>
+            <div id="projects2" class="card-project">
+                <img src="images/proj2.png" alt="">
+                <div id="container-card">
+                    <h4>Removalist company website</h4>
+                    <p>Creation of a website from scratch of a removalist company</p>
+                    <div class="tecnologies">
+                        <span>CSS</span>
+                        <span>PHP</span>
+                    </div>
+                    <a href="https://nathansgeneraltransport.com/" target="_blank">Go to project</a>
+                </div>
+            </div>
+            <div id="projects2" class="card-project">
+                <img src="images/proj3.png" alt="">
+                <div id="container-card">
+                    <h4>Flappy bird variation</h4>
+                    <p>Project made on my education, variation of a game</p>
+                    <div class="tecnologies">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="https://github.com/eduardgip85/variaton-of-flappy-bird" target="_blank">Go to project</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <button type="submit">
-            Enviar
-        </button>
-            
-    </form>
+    <section id="contact">
+        <div class="container">
+            <form action="action_page.php">
+
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+                <label for="subject">Subject</label>
+                <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+                <input type="submit" value="Submit">
+
+            </form>
+        </div>
+    </section>
+
 </body>
 </html>
