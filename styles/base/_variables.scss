@@ -1,0 +1,31 @@
+//colors
+$bgprimary: rgb(97, 122, 247);
+$bgsecondary: #e0e7ff;
+$bghovernav: rgb(117, 139, 249);
+$textsecondary: #e0e7ff;
+
+//width
+$maxwidth: 1280px;
+
+//typography
+$font-family-base:'Rubik', sans-serif;
+$font-weight-base: 500;
+$font-optical-sizing: auto;
+$font-style-base: normal;
+
+//variables of card
+$spacers-card: (
+    1: 0.5rem,
+    2: 1rem,
+    3: 1.5rem,
+    4: 2rem,
+    5: 5rem,
+    6: 3rem,
+    7: 4rem
+);
+
+$colors-card: (
+    dark: #111827,
+    text: #374151,
+    white: #ffffff
+);

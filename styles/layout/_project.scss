@@ -1,0 +1,92 @@
+@use 'sass:map';
+@use "../base/variables" as *;
+
+.projects {
+    padding: 5rem 0;
+    background-color: map.get($colors-card, white);
+    
+    &__title {
+        font-size: 2rem;
+        font-weight: bold;
+        text-align: center;
+        color: map.get($colors-card, dark);
+        margin-bottom: map.get($spacers-card, 4);
+    }
+    
+    &__container {
+        max-width: $maxwidth;
+        margin: 0 auto;
+        padding: 0 map.get($spacers-card, 2);
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: map.get($spacers-card, 4);
+    }
+}
+
+.project-card {
+    background-color: map.get($colors-card, white);
+    border-radius: 20px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    
+    &:hover {
+        background-color: #cacaca8e;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+    
+    &__img {
+        width: 100%;
+        height: 12rem;
+        object-fit: cover;
+    }
+    
+    &__content {
+        padding: map.get($spacers-card, 3);
+    }
+    
+    &__title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: map.get($colors-card, dark);
+        margin-bottom: map.get($spacers-card, 1);
+    }
+    
+    &__description {
+        color: map.get($colors-card, text);
+        margin-bottom: map.get($spacers-card, 2);
+        line-height: 1.5;
+    }
+    
+    &__tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: map.get($spacers-card, 1);
+        margin-bottom: map.get($spacers-card, 2);
+    }
+    
+    &__tag {
+        padding: 0.25rem 0.75rem;
+        background-color: #dbeafe;
+        color: #2563eb;
+        border-radius: 9999px;
+        font-size: 0.875rem;
+    }
+    
+    &__link {
+        display: inline-flex;
+        align-items: center;
+        color: map.get($colors-card, text);
+        padding: 10px;
+        background-color: #92a6c7;
+        border-radius: 20px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            color: #2563eb;
+            background-color: #b4d1ff;
+        }
+    }
+}

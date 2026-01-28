@@ -4,147 +4,149 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio HTML & CSS</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
     
-    <section id="navigation"> 
-        <nav class="nav">
-            <a href="#hero">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </section>
+    <nav class="nav">
+        <div class="nav__container">
+            <a href="#hero" class="nav__link">Home</a>
+            <a href="#about" class="nav__link">About</a>
+            <a href="#skills" class="nav__link">Skills</a>
+            <a href="#projects" class="nav__link">Projects</a>
+            <a href="#contact" class="nav__link">Contact</a>
+        </div>
+    </nav>
 
-    <section id="hero" aria-label="Thats the hero of the page">
-        <h1>Hi, I'm Eduard Goma</h1>
-        <h3>Full Stack web Developer</h3>
-        <p>I craft beatiful and functional web experiences with modern technologies. Passionate about clean code and innovative solutions.</p>
+    <section class="hero" aria-label="Hero section of the page">
+        <h1 class="hero__title">Hi, I'm Eduard Goma</h1>
+        <h2 class="hero__subtitle">Full Stack Web Developer</h2>
+        <p class="hero__description">I craft beautiful and functional web experiences with modern technologies. Passionate about clean code and innovative solutions.</p>
 
-        <div id="social">
-            <a href="">
-                <img src="images/github.png" alt="">
+        <div class="hero__social">
+            <a href="#" class="hero__social-link">
+                <img src="images/github.png" alt="GitHub" class="hero__social-icon">
             </a>
-            <a href="">
-                <img src="images/linkedin.png" alt="">
+            <a href="#" class="hero__social-link">
+                <img src="images/linkedin.png" alt="LinkedIn" class="hero__social-icon">
             </a>
-            <a href="">
-                <img src="images/email.png" alt="">
+            <a href="#" class="hero__social-link">
+                <img src="images/email.png" alt="Email" class="hero__social-icon">
             </a>
         </div>
 
-        <a id="btn-view" href="#about">View my work</a>
+        <a href="#about" class="hero__cta">View my work</a>
     </section>
 
-    <section id="about">
-        <div id="about-container">
-            <div class="img-about"></div>
-            <div class="text-about">
-                <h1>About me</h1>
-                <p>
+    <section class="about">
+        <h2 class="about__title">About me</h2>
+        <div class="about__container">
+            <div class="about__img"></div>
+            <div class="about__text">
+                <p class="about__description">
                     I'm a passionate web developer with over 5 years of experience building responsive and user-friendly web applications. I specialize in modern JavaScript frameworks and have a keen eye for design.
-                    <br>
+                </p>
+                <p class="about__description">
                     My journey in web development started with a curiosity about how websites work, and has evolved into a career where I get to create digital experiences that make a difference.
-                    <br>
+                </p>
+                <p class="about__description">
                     When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.
-                    (lorem coding)
                 </p>
         </div>
     </section>
 
-    <section id="skills">
-        <h2>Skills</h2>
-        <div id="skills-container">
-            <div id="front-end-skills">
-                <h3>Frontend</h3>
-                <ul>
-                    <li>React & Next.js</li>
-                    <li>TypeScript</li>
-                    <li>Tailwind CSS</li>
-                    <li>HTML5 & CSS3</li>
+    <section class="skills">
+        <h2 class="skills__title">Skills</h2>
+        <div class="skills__container">
+            <div class="skill-card skill-card--frontend">
+                <h3 class="skill-card__title">Frontend</h3>
+                <ul class="skill-card__list">
+                    <li class="skill-card__item">React & Next.js</li>
+                    <li class="skill-card__item">TypeScript</li>
+                    <li class="skill-card__item">Tailwind CSS</li>
+                    <li class="skill-card__item">HTML5 & CSS3</li>
                 </ul>
             </div>
-            <div id="back-end-skills">
-                <h3>Backend</h3>
-                <ul>
-                    <li>Node.js</li>
-                    <li>Express</li>
-                    <li>MongoDB</li>
-                    <li>PostgreSQL</li>
+            <div class="skill-card skill-card--backend">
+                <h3 class="skill-card__title">Backend</h3>
+                <ul class="skill-card__list">
+                    <li class="skill-card__item">Node.js</li>
+                    <li class="skill-card__item">Express</li>
+                    <li class="skill-card__item">MongoDB</li>
+                    <li class="skill-card__item">PostgreSQL</li>
                 </ul>
             </div>
-            <div id="ui-ux-skills">
-                <h3>UI/UX</h3>
-                <ul>
-                    <li>Figma</li>
-                    <li>Responsive Design</li>
-                    <li>User Research</li>
-                    <li>Prototyping</li>
+            <div class="skill-card skill-card--uiux">
+                <h3 class="skill-card__title">UI/UX</h3>
+                <ul class="skill-card__list">
+                    <li class="skill-card__item">Figma</li>
+                    <li class="skill-card__item">Responsive Design</li>
+                    <li class="skill-card__item">User Research</li>
+                    <li class="skill-card__item">Prototyping</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <section id="projects">
-        <h1>My projects</h1>
-        <div class="projects-container">
-            <div id="projects1" class="card-project">
-                <img src="images/proj1.png" alt="">
-                <div id="container-card">
-                    <h4>Ammartec</h4>
-                    <p>Creation of a webpage from scratch on a space design sector</p>
-                    <div class="tecnologies">
-                        <span>Laravel</span>
-                        <span>JavaScript</span>
+    <section class="projects">
+        <h2 class="projects__title">My projects</h2>
+        <div class="projects__container">
+            <article class="project-card">
+                <img src="images/proj1.png" alt="Ammartec project" class="project-card__img">
+                <div class="project-card__content">
+                    <h3 class="project-card__title">Ammartec</h3>
+                    <p class="project-card__description">Creation of a webpage from scratch on a space design sector</p>
+                    <div class="project-card__tags">
+                        <span class="project-card__tag">Laravel</span>
+                        <span class="project-card__tag">JavaScript</span>
                     </div>
-                    <a href="https://www.amartec.es/" target="_blank">Go to project</a>
+                    <a href="https://www.amartec.es/" target="_blank" class="project-card__link">Go to project</a>
                 </div>
-            </div>
-            <div id="projects2" class="card-project">
-                <img src="images/proj2.png" alt="">
-                <div id="container-card">
-                    <h4>Removalist company website</h4>
-                    <p>Creation of a website from scratch of a removalist company</p>
-                    <div class="tecnologies">
-                        <span>CSS</span>
-                        <span>PHP</span>
+            </article>
+            
+            <article class="project-card">
+                <img src="images/proj2.png" alt="Removalist company website" class="project-card__img">
+                <div class="project-card__content">
+                    <h3 class="project-card__title">Removalist company website</h3>
+                    <p class="project-card__description">Creation of a website from scratch of a removalist company</p>
+                    <div class="project-card__tags">
+                        <span class="project-card__tag">CSS</span>
+                        <span class="project-card__tag">PHP</span>
                     </div>
-                    <a href="https://nathansgeneraltransport.com/" target="_blank">Go to project</a>
+                    <a href="https://nathansgeneraltransport.com/" target="_blank" class="project-card__link">Go to project</a>
                 </div>
-            </div>
-            <div id="projects2" class="card-project">
-                <img src="images/proj3.png" alt="">
-                <div id="container-card">
-                    <h4>Flappy bird variation</h4>
-                    <p>Project made on my education, variation of a game</p>
-                    <div class="tecnologies">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+            </article>
+            
+            <article class="project-card">
+                <img src="images/proj3.png" alt="Flappy bird variation" class="project-card__img">
+                <div class="project-card__content">
+                    <h3 class="project-card__title">Flappy bird variation</h3>
+                    <p class="project-card__description">Project made on my education, variation of a game</p>
+                    <div class="project-card__tags">
+                        <span class="project-card__tag">HTML</span>
+                        <span class="project-card__tag">CSS</span>
+                        <span class="project-card__tag">JavaScript</span>
                     </div>
-                    <a href="https://github.com/eduardgip85/variaton-of-flappy-bird" target="_blank">Go to project</a>
+                    <a href="https://github.com/eduardgip85/variaton-of-flappy-bird" target="_blank" class="project-card__link">Go to project</a>
                 </div>
-            </div>
+            </article>
         </div>
     </section>
 
-    <section id="contact">
-        <div class="container">
-            <form action="action_page.php">
+    <section class="contact">
+        <h2 class="contact__title">Contact me</h2>
+        <div class="contact__container">
+            <form action="action_page.php" class="contact__form">
+                <label for="fname" class="contact__label">First Name</label>
+                <input type="text" id="fname" name="firstname" placeholder="Your name.." class="contact__input">
 
-                <label for="fname">First Name</label>
-                <input type="text" id="fname" name="firstname" placeholder="Your name..">
+                <label for="lname" class="contact__label">Last Name</label>
+                <input type="text" id="lname" name="lastname" placeholder="Your last name.." class="contact__input">
 
-                <label for="lname">Last Name</label>
-                <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+                <label for="subject" class="contact__label">Subject</label>
+                <textarea id="subject" name="subject" placeholder="Write something.." class="contact__textarea"></textarea>
 
-                <label for="subject">Subject</label>
-                <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
-
-                <input type="submit" value="Submit">
-
+                <input type="submit" value="Submit" class="contact__submit">
             </form>
         </div>
     </section>
