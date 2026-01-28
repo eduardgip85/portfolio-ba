@@ -1,0 +1,84 @@
+@use 'sass:map';
+@use "../base/variables" as *;
+
+.hero {
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(to bottom right, #eff6ff, #e0e7ff);
+    padding: 5rem map.get($spacers-card, 2);
+    
+    &__title {
+        font-size: map.get($spacers-card, 6);
+        font-weight: bold;
+        color: map.get($colors-card, dark);
+        margin-bottom: map.get($spacers-card, 2);
+    }
+    
+    &__subtitle {
+        font-size: 1.5rem;
+        color: map.get($colors-card, text);
+        font-weight: 500;
+        margin-bottom: map.get($spacers-card, 2);
+    }
+    
+    &__description {
+        font-size: 1.1rem;
+        color: #4b5563;
+        margin-bottom: map.get($spacers-card, 3);
+        max-width: 600px;
+    }
+    
+    &__social {
+        display: flex;
+        justify-content: center;
+        gap: map.get($spacers-card, 3);
+        margin-bottom: map.get($spacers-card, 4);
+    }
+    
+    &__social-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 3rem;
+        height: 3rem;
+        background-color: map.get($colors-card, white);
+        border-radius: 50%;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        text-decoration: none;
+        color: map.get($colors-card, text);
+        transition: all 0.3s ease;
+        
+        &:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            color: #2563eb;
+            transform: scale(1.1);
+        }
+    }
+    
+    &__social-icon {
+        max-width: 40px;
+    }
+    
+    &__cta {
+        padding: map.get($spacers-card, 2) map.get($spacers-card, 4);
+        background-color: #2563eb;
+        color: map.get($colors-card, white);
+        border: none;
+        font-size: 1rem;
+        font-weight: 500;
+        border-radius: 20px;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    }
+}

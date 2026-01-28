@@ -1,0 +1,14 @@
+@use "./base/variables" as *;
+@use 'components/cards';
+@use 'components/navbar';
+@use 'layout/header';
+@use 'layout/about';
+@use 'layout/project';
+@use 'components/form';
+
+*{
+    font-family: $font-family-base;
+    font-optical-sizing: $font-optical-sizing;
+    font-weight: $font-weight-base;
+    font-style: $font-style-base;
+}
